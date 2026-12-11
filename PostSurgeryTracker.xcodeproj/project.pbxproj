@@ -1,0 +1,550 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		132C22E0427FB47A23314A4C /* PostSurgeryTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CAA4EFA930B38B7FF7C28A4 /* PostSurgeryTrackerApp.swift */; };
+		171DD8847A905A636D0E4B6D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C7A0B71139ABAF6369AFA160 /* PrivacyInfo.xcprivacy */; };
+		18397F0FE37C72AB3401854B /* RecoveryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BC569253745FBE034D1C1E9 /* RecoveryModels.swift */; };
+		27E1013FE5C1A5CC9CD01A9B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A258B15A6289AECBCD726B05 /* Assets.xcassets */; };
+		2F49A598D437B26CED5914E2 /* LocalBufferStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EFB9B46F1C7A41A59E1DF0D /* LocalBufferStore.swift */; };
+		3372B85BF44D25F3E991A40F /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB0541F5D8D07CDA509356F /* OverviewView.swift */; };
+		46E69580C34C0AFB9AA3ADF4 /* TrendsAndLogsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430B40AC5D01BCBDD1D9C41A /* TrendsAndLogsView.swift */; };
+		47BC41AC42AC9148E87EA143 /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = E43D4368F2B00D1FB6E03919 /* ReminderScheduler.swift */; };
+		679189647E2E0506CAE7BA5A /* PostSurgeryTrackerWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = ABE6EEFE8C9CF7DA10B928B9 /* PostSurgeryTrackerWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6DA857BA03C23A4F01853585 /* GaitMechanicsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AB85A3F97F1AE46198F1D5A /* GaitMechanicsView.swift */; };
+		74375EE075EC32DCD37E0034 /* CoreMotionCalibrationAndInsightsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF2B6A291720A64D00A4DD4B /* CoreMotionCalibrationAndInsightsService.swift */; };
+		7708FB00438512542068F368 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C5E66DC314F84B2A100C98BE /* PrivacyInfo.xcprivacy */; };
+		847E50DBC226D0045AADE5B2 /* WatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD23C0B9AFE43843FD71A230 /* WatchSessionManager.swift */; };
+		87B4C56842D0CFE1CC35D290 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7B2244A5273216C31D16E0AA /* Assets.xcassets */; };
+		A32F3C01FA305D2D1EEDA890 /* BackupRestore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D2B5F979DAE41E067527C7C /* BackupRestore.swift */; };
+		A713DF90C66306156C18EDB0 /* ChartSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A960E5A4202EE0D8D79B3B /* ChartSupport.swift */; };
+		A85ADB5E37DFCA353B1C7F33 /* VolumeActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D279514F910521B09C09A39A /* VolumeActivityView.swift */; };
+		AB0B86734A0939D718076E0D /* ExportAndSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C2F4186F54CAE3B852CB775 /* ExportAndSettingsView.swift */; };
+		B1C9CE6B52BFAA3FFD9F03E8 /* PhoneWatchSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68C265E328BADE658FA10EE4 /* PhoneWatchSessionManager.swift */; };
+		B483909BD1D0ECA397D9FC15 /* OnboardingAndProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77D9D9AB33E52497753EF724 /* OnboardingAndProfileView.swift */; };
+		D4E9224E82D5CD72885741B8 /* RecoveryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BC569253745FBE034D1C1E9 /* RecoveryModels.swift */; };
+		DC48767D2ADA6E82FE886CF3 /* PostSurgeryTrackerWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDDF807A2F49734ED411FC2 /* PostSurgeryTrackerWatchApp.swift */; };
+		E5D51A90C901AC35FBDFE2AC /* LegalAndPrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A70B0187EB4F455DC5B7BF7 /* LegalAndPrivacyView.swift */; };
+		F6AB4AC162A09C7DC2F10977 /* HealthKitRecoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA613C9A8FA4C987EE248B4A /* HealthKitRecoveryService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D8AFDD3DBF5B35F85A9E50AF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DBF58AC08BBB2AD8F1E69D01 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C042F49815556AEBD7F8C078;
+			remoteInfo = PostSurgeryTrackerWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		09A4DE6E8617AD1AE85D9504 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				679189647E2E0506CAE7BA5A /* PostSurgeryTrackerWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1AB85A3F97F1AE46198F1D5A /* GaitMechanicsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GaitMechanicsView.swift; sourceTree = "<group>"; };
+		1BC569253745FBE034D1C1E9 /* RecoveryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryModels.swift; sourceTree = "<group>"; };
+		1C2F4186F54CAE3B852CB775 /* ExportAndSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportAndSettingsView.swift; sourceTree = "<group>"; };
+		3A70B0187EB4F455DC5B7BF7 /* LegalAndPrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegalAndPrivacyView.swift; sourceTree = "<group>"; };
+		430B40AC5D01BCBDD1D9C41A /* TrendsAndLogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsAndLogsView.swift; sourceTree = "<group>"; };
+		49A960E5A4202EE0D8D79B3B /* ChartSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartSupport.swift; sourceTree = "<group>"; };
+		4D2B5F979DAE41E067527C7C /* BackupRestore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupRestore.swift; sourceTree = "<group>"; };
+		512BA014B1F52E93F73A4108 /* PostSurgeryTracker.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PostSurgeryTracker.entitlements; sourceTree = "<group>"; };
+		53ED9D5DB014ECE450E6E9C2 /* PostSurgeryTracker.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PostSurgeryTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		68C265E328BADE658FA10EE4 /* PhoneWatchSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneWatchSessionManager.swift; sourceTree = "<group>"; };
+		6EFB9B46F1C7A41A59E1DF0D /* LocalBufferStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalBufferStore.swift; sourceTree = "<group>"; };
+		77D9D9AB33E52497753EF724 /* OnboardingAndProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingAndProfileView.swift; sourceTree = "<group>"; };
+		7B2244A5273216C31D16E0AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8FB0541F5D8D07CDA509356F /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		9CAA4EFA930B38B7FF7C28A4 /* PostSurgeryTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostSurgeryTrackerApp.swift; sourceTree = "<group>"; };
+		A258B15A6289AECBCD726B05 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ABE6EEFE8C9CF7DA10B928B9 /* PostSurgeryTrackerWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PostSurgeryTrackerWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD23C0B9AFE43843FD71A230 /* WatchSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionManager.swift; sourceTree = "<group>"; };
+		BFDDF807A2F49734ED411FC2 /* PostSurgeryTrackerWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostSurgeryTrackerWatchApp.swift; sourceTree = "<group>"; };
+		C5E66DC314F84B2A100C98BE /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C7A0B71139ABAF6369AFA160 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		CA613C9A8FA4C987EE248B4A /* HealthKitRecoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitRecoveryService.swift; sourceTree = "<group>"; };
+		D279514F910521B09C09A39A /* VolumeActivityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumeActivityView.swift; sourceTree = "<group>"; };
+		E43D4368F2B00D1FB6E03919 /* ReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderScheduler.swift; sourceTree = "<group>"; };
+		EF2B6A291720A64D00A4DD4B /* CoreMotionCalibrationAndInsightsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreMotionCalibrationAndInsightsService.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5B2DB3EDBF1B4221CB85050B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1BC569253745FBE034D1C1E9 /* RecoveryModels.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		8F1008002EDE87534D74A4FE /* WatchSources */ = {
+			isa = PBXGroup;
+			children = (
+				A258B15A6289AECBCD726B05 /* Assets.xcassets */,
+				BFDDF807A2F49734ED411FC2 /* PostSurgeryTrackerWatchApp.swift */,
+				C5E66DC314F84B2A100C98BE /* PrivacyInfo.xcprivacy */,
+				AD23C0B9AFE43843FD71A230 /* WatchSessionManager.swift */,
+			);
+			path = WatchSources;
+			sourceTree = "<group>";
+		};
+		CF0B894BCCF8B26FB3C651A0 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7B2244A5273216C31D16E0AA /* Assets.xcassets */,
+				4D2B5F979DAE41E067527C7C /* BackupRestore.swift */,
+				49A960E5A4202EE0D8D79B3B /* ChartSupport.swift */,
+				EF2B6A291720A64D00A4DD4B /* CoreMotionCalibrationAndInsightsService.swift */,
+				1C2F4186F54CAE3B852CB775 /* ExportAndSettingsView.swift */,
+				1AB85A3F97F1AE46198F1D5A /* GaitMechanicsView.swift */,
+				CA613C9A8FA4C987EE248B4A /* HealthKitRecoveryService.swift */,
+				3A70B0187EB4F455DC5B7BF7 /* LegalAndPrivacyView.swift */,
+				6EFB9B46F1C7A41A59E1DF0D /* LocalBufferStore.swift */,
+				77D9D9AB33E52497753EF724 /* OnboardingAndProfileView.swift */,
+				8FB0541F5D8D07CDA509356F /* OverviewView.swift */,
+				68C265E328BADE658FA10EE4 /* PhoneWatchSessionManager.swift */,
+				512BA014B1F52E93F73A4108 /* PostSurgeryTracker.entitlements */,
+				9CAA4EFA930B38B7FF7C28A4 /* PostSurgeryTrackerApp.swift */,
+				C7A0B71139ABAF6369AFA160 /* PrivacyInfo.xcprivacy */,
+				E43D4368F2B00D1FB6E03919 /* ReminderScheduler.swift */,
+				430B40AC5D01BCBDD1D9C41A /* TrendsAndLogsView.swift */,
+				D279514F910521B09C09A39A /* VolumeActivityView.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		CF861E007F6ACC98AF65BCD9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				53ED9D5DB014ECE450E6E9C2 /* PostSurgeryTracker.app */,
+				ABE6EEFE8C9CF7DA10B928B9 /* PostSurgeryTrackerWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FD503DD98B86BBC9742991F6 = {
+			isa = PBXGroup;
+			children = (
+				5B2DB3EDBF1B4221CB85050B /* Shared */,
+				CF0B894BCCF8B26FB3C651A0 /* Sources */,
+				8F1008002EDE87534D74A4FE /* WatchSources */,
+				CF861E007F6ACC98AF65BCD9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		52872DE697F6B89513F11252 /* PostSurgeryTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C1CDB88B29C11716EA40D7DF /* Build configuration list for PBXNativeTarget "PostSurgeryTracker" */;
+			buildPhases = (
+				FA92565DA9EC73442D8A6824 /* Sources */,
+				9B2CB3DEB28A5E41A94C49D9 /* Resources */,
+				09A4DE6E8617AD1AE85D9504 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				91FDF6376779AE054DECFE35 /* PBXTargetDependency */,
+			);
+			name = PostSurgeryTracker;
+			packageProductDependencies = (
+			);
+			productName = PostSurgeryTracker;
+			productReference = 53ED9D5DB014ECE450E6E9C2 /* PostSurgeryTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C042F49815556AEBD7F8C078 /* PostSurgeryTrackerWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0D048432AD3DA07FF803FF50 /* Build configuration list for PBXNativeTarget "PostSurgeryTrackerWatch" */;
+			buildPhases = (
+				2B41835358B6A4D08876175F /* Sources */,
+				FB0172937A485A0D8D3A07BE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PostSurgeryTrackerWatch;
+			packageProductDependencies = (
+			);
+			productName = PostSurgeryTrackerWatch;
+			productReference = ABE6EEFE8C9CF7DA10B928B9 /* PostSurgeryTrackerWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DBF58AC08BBB2AD8F1E69D01 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					52872DE697F6B89513F11252 = {
+						DevelopmentTeam = BQBDWT685T;
+						ProvisioningStyle = Automatic;
+					};
+					C042F49815556AEBD7F8C078 = {
+						DevelopmentTeam = BQBDWT685T;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 489D4A08F142C6835CFEC9EF /* Build configuration list for PBXProject "PostSurgeryTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FD503DD98B86BBC9742991F6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CF861E007F6ACC98AF65BCD9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				52872DE697F6B89513F11252 /* PostSurgeryTracker */,
+				C042F49815556AEBD7F8C078 /* PostSurgeryTrackerWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9B2CB3DEB28A5E41A94C49D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				87B4C56842D0CFE1CC35D290 /* Assets.xcassets in Resources */,
+				171DD8847A905A636D0E4B6D /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB0172937A485A0D8D3A07BE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27E1013FE5C1A5CC9CD01A9B /* Assets.xcassets in Resources */,
+				7708FB00438512542068F368 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2B41835358B6A4D08876175F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC48767D2ADA6E82FE886CF3 /* PostSurgeryTrackerWatchApp.swift in Sources */,
+				D4E9224E82D5CD72885741B8 /* RecoveryModels.swift in Sources */,
+				847E50DBC226D0045AADE5B2 /* WatchSessionManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA92565DA9EC73442D8A6824 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A32F3C01FA305D2D1EEDA890 /* BackupRestore.swift in Sources */,
+				A713DF90C66306156C18EDB0 /* ChartSupport.swift in Sources */,
+				74375EE075EC32DCD37E0034 /* CoreMotionCalibrationAndInsightsService.swift in Sources */,
+				AB0B86734A0939D718076E0D /* ExportAndSettingsView.swift in Sources */,
+				6DA857BA03C23A4F01853585 /* GaitMechanicsView.swift in Sources */,
+				F6AB4AC162A09C7DC2F10977 /* HealthKitRecoveryService.swift in Sources */,
+				E5D51A90C901AC35FBDFE2AC /* LegalAndPrivacyView.swift in Sources */,
+				2F49A598D437B26CED5914E2 /* LocalBufferStore.swift in Sources */,
+				B483909BD1D0ECA397D9FC15 /* OnboardingAndProfileView.swift in Sources */,
+				3372B85BF44D25F3E991A40F /* OverviewView.swift in Sources */,
+				B1C9CE6B52BFAA3FFD9F03E8 /* PhoneWatchSessionManager.swift in Sources */,
+				132C22E0427FB47A23314A4C /* PostSurgeryTrackerApp.swift in Sources */,
+				18397F0FE37C72AB3401854B /* RecoveryModels.swift in Sources */,
+				47BC41AC42AC9148E87EA143 /* ReminderScheduler.swift in Sources */,
+				46E69580C34C0AFB9AA3ADF4 /* TrendsAndLogsView.swift in Sources */,
+				A85ADB5E37DFCA353B1C7F33 /* VolumeActivityView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		91FDF6376779AE054DECFE35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C042F49815556AEBD7F8C078 /* PostSurgeryTrackerWatch */;
+			targetProxy = D8AFDD3DBF5B35F85A9E50AF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1DEDF4C9C7741CB6C5712DD6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQBDWT685T;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Recovery;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.bmalthi.postsurgerytracker;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bmalthi.postsurgerytracker.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		3C168A429002FC4010314484 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQBDWT685T;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Recovery;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.bmalthi.postsurgerytracker;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bmalthi.postsurgerytracker.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		983968E5B1D353D2F8D8677E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/PostSurgeryTracker.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQBDWT685T;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PostSurgery;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Reads gait mechanics, walking volume, workouts, height (for stride calibration), heart rate, HRV, VO2 Max, wrist temperature, sleep, and daylight from Apple Health to build your local post-surgery recovery buffer and charts.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Uses 7-day motion and pedometer history on-device to calibrate your personal stride length, walking cadence, within-walk fatigue retention, and daytime mobilization streaks. Data never leaves your device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bmalthi.postsurgerytracker;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B7EA93B3E7DE079FF0E1B7E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		C87E1EE3002CF5A27DCD4163 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		F56AC356E005FD78D909E10F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/PostSurgeryTracker.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BQBDWT685T;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PostSurgery;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Reads gait mechanics, walking volume, workouts, height (for stride calibration), heart rate, HRV, VO2 Max, wrist temperature, sleep, and daylight from Apple Health to build your local post-surgery recovery buffer and charts.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "Uses 7-day motion and pedometer history on-device to calibrate your personal stride length, walking cadence, within-walk fatigue retention, and daytime mobilization streaks. Data never leaves your device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bmalthi.postsurgerytracker;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0D048432AD3DA07FF803FF50 /* Build configuration list for PBXNativeTarget "PostSurgeryTrackerWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C168A429002FC4010314484 /* Debug */,
+				1DEDF4C9C7741CB6C5712DD6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		489D4A08F142C6835CFEC9EF /* Build configuration list for PBXProject "PostSurgeryTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C87E1EE3002CF5A27DCD4163 /* Debug */,
+				B7EA93B3E7DE079FF0E1B7E1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C1CDB88B29C11716EA40D7DF /* Build configuration list for PBXNativeTarget "PostSurgeryTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				983968E5B1D353D2F8D8677E /* Debug */,
+				F56AC356E005FD78D909E10F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DBF58AC08BBB2AD8F1E69D01 /* Project object */;
+}

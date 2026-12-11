@@ -1,0 +1,67 @@
+name: PostSurgeryTracker
+options:
+  bundleIdPrefix: com.bmalthi
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+  xcodeVersion: "16.0"
+
+targets:
+  PostSurgeryTracker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Shared
+    dependencies:
+      - target: PostSurgeryTrackerWatch
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bmalthi.postsurgerytracker
+        DEVELOPMENT_TEAM: BQBDWT685T
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: Sources/PostSurgeryTracker.entitlements
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "PostSurgery"
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_NSHealthShareUsageDescription: "Reads gait mechanics, walking volume, workouts, height (for stride calibration), heart rate, HRV, VO2 Max, wrist temperature, sleep, and daylight from Apple Health to build your local post-surgery recovery buffer and charts."
+        INFOPLIST_KEY_NSMotionUsageDescription: "Uses 7-day motion and pedometer history on-device to calibrate your personal stride length, walking cadence, within-walk fatigue retention, and daytime mobilization streaks. Data never leaves your device."
+
+  PostSurgeryTrackerWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - path: WatchSources
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bmalthi.postsurgerytracker.watchkitapp
+        DEVELOPMENT_TEAM: BQBDWT685T
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES
+        SKIP_INSTALL: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Recovery"
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_WKApplication: YES
+        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: com.bmalthi.postsurgerytracker
+
+schemes:
+  PostSurgeryTracker:
+    build:
+      targets:
+        PostSurgeryTracker: all
+  PostSurgeryTrackerWatch:
+    build:
+      targets:
+        PostSurgeryTrackerWatch: all
